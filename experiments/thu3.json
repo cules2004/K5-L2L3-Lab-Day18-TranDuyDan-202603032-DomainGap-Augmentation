@@ -1,0 +1,14 @@
+{
+  "note": "So với thu2, lật ngang ảnh với xác suất 50% có thể giúp mô hình nhận diện xe và người ở nhiều hướng hơn.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

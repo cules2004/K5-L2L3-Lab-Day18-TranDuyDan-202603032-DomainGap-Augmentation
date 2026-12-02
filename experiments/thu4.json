@@ -1,0 +1,15 @@
+{
+  "note": "So với thu3, thêm Mosaic có thể giúp mô hình phát hiện tốt hơn các xe và người nhỏ trong ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
